@@ -1,3 +1,32 @@
+<<<<<<< HEAD
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+tf_env/
+
+# Data and models (optional to avoid pushing large files)
+data/
+models/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Text embeddings or large downloads
+glove.6B.200d.txt
+=======
 # Virtual environments
 tf_env/
 venv/
@@ -27,3 +56,10 @@ glove*.txt
 # OS
 Thumbs.db
 .DS_Store
+>>>>>>> 5865dd0 (Initial BiLSTM project (code only, models excluded))
+<<<<<<< HEAD
+# content from the commit you are rebasing onto
+=======
+# your new .gitignore content
+>>>>>>> 5865dd0
+
